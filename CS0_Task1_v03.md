@@ -6,7 +6,7 @@
 
 ##a) What were the main reasons the project failed?
 #Over designed very rigid, and roles where not distributed correctly. 
-*To many external firms where needed to achieve the workload. 
+* To many external firms where needed to achieve the workload. 
 *The external partner changed often. There was no clear unified direction in which the project was directed. 
 *There where chronically changes of the milestones, which made efficient planing impossible. 
 *Task where implemented more than once due to a lack of of proper management. 
