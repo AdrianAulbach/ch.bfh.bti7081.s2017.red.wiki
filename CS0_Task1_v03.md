@@ -1,10 +1,10 @@
-CS0 – Task 1
-1. Eachteammemberreadsthereport
-2. Withinyourteam,discussyourfindingsconcerningthequestionsabove 
-3. Summarizeyourfindings
+#CS0 – Task 1
+###1. Each team member reads the report
+###2. With in your team,discuss your findings concerning the questions above 
+###3. Summarize your findings
 
 
-a) What were the main reasons the project failed?
+##a) What were the main reasons the project failed?
 Over designed very rigid, and roles where not distributed correctly. 
 To many external firms where needed to achieve the workload. 
 The external partner changed often. There was no clear unified direction in which the project was directed. 
@@ -16,12 +16,12 @@ Planned synergies where not used during the Project.
 Lacking know how in the teams and in the management.
 No clear specifications where provided to the external firms, which led to its own dynamic of the external firms.
 
-b) Why is software complex?
+##b) Why is software complex?
 Many components
 Software doesn't need to be complex but it can evolve over the development cycle into a complex and intricate form which at  
    one point becomes very hard to manage.
 
-c) Why is software engineering challenging?
+##c) Why is software engineering challenging?
 Every body has a different opinion and approach and non of them are strictly seen wrong or less optimal.
 Because software is complex and people are stupid 👍 
 
