@@ -28,4 +28,10 @@
 
 ##d) What are the implications for software engineering?
 * To Do
+* U should test all your stuff well
+* With increased complexity u can't develop software by your self, go and get you some indians to write your code for cheap...
+* U should know requirements of tha project
+* Don't work to hard and get a beer, nobody cares anyways
+* 
+
 
