@@ -17,7 +17,7 @@
 * No clear specifications where provided to the external firms, which led to its own dynamic of the external firms.
 
 ##b) Why is software complex?
-*Many components
+* Many components
 * Software doesn't need to be complex but it can evolve over the development cycle into a complex and intricate form which at  
    one point becomes very hard to manage.
 
